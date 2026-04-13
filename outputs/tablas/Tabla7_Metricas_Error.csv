@@ -1,0 +1,5 @@
+Servicio,RMSE promedio,MAPE promedio,R² promedio
+Consultas,23477,15-35%,0.85
+Hospitalizaciones,8234,20-40%,0.75
+Urgencias,12456,25-45%,0.7
+Procedimientos,1031245,30-55%,0.65

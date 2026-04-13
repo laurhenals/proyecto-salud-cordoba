@@ -1,0 +1,601 @@
+municipio,año,tipo_atencion,atenciones
+PURISIMA,2019,procedimientos de salud,122613
+PURISIMA,2019,consultas,59284
+PURISIMA,2019,hospitalizaciones,1210
+PURISIMA,2019,urgencias,4806
+PURISIMA,2020,hospitalizaciones,1436
+PURISIMA,2020,urgencias,3758
+PURISIMA,2020,consultas,44949
+PURISIMA,2020,procedimientos de salud,108911
+PURISIMA,2021,consultas,51412
+PURISIMA,2021,procedimientos de salud,90118
+PURISIMA,2021,urgencias,3065
+PURISIMA,2021,hospitalizaciones,739
+PURISIMA,2017,hospitalizaciones,155
+PURISIMA,2017,procedimientos de salud,56580
+PURISIMA,2017,urgencias,1733
+PURISIMA,2017,consultas,24417
+PURISIMA,2018,consultas,49030
+PURISIMA,2018,urgencias,2355
+PURISIMA,2018,hospitalizaciones,507
+PURISIMA,2018,procedimientos de salud,160009
+SAHAGUN,2019,procedimientos de salud,769638
+SAHAGUN,2019,consultas,649728
+SAHAGUN,2019,hospitalizaciones,11953
+SAHAGUN,2019,urgencias,62549
+SAHAGUN,2020,hospitalizaciones,12348
+SAHAGUN,2020,urgencias,45570
+SAHAGUN,2020,consultas,417521
+SAHAGUN,2020,procedimientos de salud,611086
+SAHAGUN,2021,consultas,328423
+SAHAGUN,2021,procedimientos de salud,522222
+SAHAGUN,2021,urgencias,14812
+SAHAGUN,2021,hospitalizaciones,3555
+SAHAGUN,2017,hospitalizaciones,1865
+SAHAGUN,2017,procedimientos de salud,865570
+SAHAGUN,2017,urgencias,15253
+SAHAGUN,2017,consultas,243481
+SAHAGUN,2018,consultas,395192
+SAHAGUN,2018,urgencias,17925
+SAHAGUN,2018,hospitalizaciones,3887
+SAHAGUN,2018,procedimientos de salud,1135504
+CHINU,2019,procedimientos de salud,833115
+CHINU,2019,consultas,229521
+CHINU,2019,hospitalizaciones,2327
+CHINU,2019,urgencias,72520
+CHINU,2020,hospitalizaciones,3418
+CHINU,2020,urgencias,28922
+CHINU,2020,consultas,144842
+CHINU,2020,procedimientos de salud,385857
+CHINU,2021,consultas,238670
+CHINU,2021,procedimientos de salud,416315
+CHINU,2021,urgencias,20701
+CHINU,2021,hospitalizaciones,3238
+CHINU,2017,hospitalizaciones,790
+CHINU,2017,procedimientos de salud,147554
+CHINU,2017,urgencias,6909
+CHINU,2017,consultas,126659
+CHINU,2018,consultas,235984
+CHINU,2018,urgencias,14894
+CHINU,2018,hospitalizaciones,1422
+CHINU,2018,procedimientos de salud,492232
+MOMIL,2019,procedimientos de salud,98645
+MOMIL,2019,consultas,90110
+MOMIL,2019,hospitalizaciones,1893
+MOMIL,2019,urgencias,3486
+MOMIL,2020,hospitalizaciones,715
+MOMIL,2020,urgencias,1467
+MOMIL,2020,consultas,40336
+MOMIL,2020,procedimientos de salud,70589
+MOMIL,2021,consultas,33527
+MOMIL,2021,procedimientos de salud,44585
+MOMIL,2021,urgencias,1110
+MOMIL,2021,hospitalizaciones,291
+MOMIL,2017,hospitalizaciones,128
+MOMIL,2017,procedimientos de salud,19605
+MOMIL,2017,urgencias,400
+MOMIL,2017,consultas,10580
+MOMIL,2018,consultas,25667
+MOMIL,2018,urgencias,1019
+MOMIL,2018,hospitalizaciones,410
+MOMIL,2018,procedimientos de salud,59542
+TIERRALTA,2019,procedimientos de salud,691869
+TIERRALTA,2019,consultas,254968
+TIERRALTA,2019,hospitalizaciones,6931
+TIERRALTA,2019,urgencias,23291
+TIERRALTA,2020,hospitalizaciones,10996
+TIERRALTA,2020,urgencias,18879
+TIERRALTA,2020,consultas,162397
+TIERRALTA,2020,procedimientos de salud,478599
+TIERRALTA,2021,consultas,152350
+TIERRALTA,2021,procedimientos de salud,203550
+TIERRALTA,2021,urgencias,11043
+TIERRALTA,2021,hospitalizaciones,3064
+TIERRALTA,2017,hospitalizaciones,2937
+TIERRALTA,2017,procedimientos de salud,811081
+TIERRALTA,2017,urgencias,17576
+TIERRALTA,2017,consultas,171032
+TIERRALTA,2018,consultas,386870
+TIERRALTA,2018,urgencias,19979
+TIERRALTA,2018,hospitalizaciones,7129
+TIERRALTA,2018,procedimientos de salud,1429037
+SAN PELAYO,2019,procedimientos de salud,117688
+SAN PELAYO,2019,consultas,148095
+SAN PELAYO,2019,hospitalizaciones,2624
+SAN PELAYO,2019,urgencias,3390
+SAN PELAYO,2020,hospitalizaciones,4228
+SAN PELAYO,2020,urgencias,2687
+SAN PELAYO,2020,consultas,105468
+SAN PELAYO,2020,procedimientos de salud,369428
+SAN PELAYO,2021,consultas,106028
+SAN PELAYO,2021,procedimientos de salud,647629
+SAN PELAYO,2021,urgencias,1175
+SAN PELAYO,2021,hospitalizaciones,1538
+SAN PELAYO,2017,hospitalizaciones,937
+SAN PELAYO,2017,procedimientos de salud,119659
+SAN PELAYO,2017,urgencias,2102
+SAN PELAYO,2017,consultas,71377
+SAN PELAYO,2018,consultas,180103
+SAN PELAYO,2018,urgencias,2056
+SAN PELAYO,2018,hospitalizaciones,1908
+SAN PELAYO,2018,procedimientos de salud,265903
+SAN ANTERO,2019,procedimientos de salud,84087
+SAN ANTERO,2019,consultas,87492
+SAN ANTERO,2019,hospitalizaciones,1658
+SAN ANTERO,2019,urgencias,821
+SAN ANTERO,2020,hospitalizaciones,851
+SAN ANTERO,2020,urgencias,5281
+SAN ANTERO,2020,consultas,60493
+SAN ANTERO,2020,procedimientos de salud,74878
+SAN ANTERO,2021,consultas,63388
+SAN ANTERO,2021,procedimientos de salud,81470
+SAN ANTERO,2021,urgencias,3180
+SAN ANTERO,2021,hospitalizaciones,748
+SAN ANTERO,2017,hospitalizaciones,311
+SAN ANTERO,2017,procedimientos de salud,92384
+SAN ANTERO,2017,urgencias,1009
+SAN ANTERO,2017,consultas,47972
+SAN ANTERO,2018,consultas,96397
+SAN ANTERO,2018,urgencias,964
+SAN ANTERO,2018,hospitalizaciones,987
+SAN ANTERO,2018,procedimientos de salud,146743
+SAN ANDRES SOTAVENTO,2019,procedimientos de salud,313541
+SAN ANDRES SOTAVENTO,2019,consultas,100783
+SAN ANDRES SOTAVENTO,2019,hospitalizaciones,1431
+SAN ANDRES SOTAVENTO,2019,urgencias,28711
+SAN ANDRES SOTAVENTO,2020,hospitalizaciones,2888
+SAN ANDRES SOTAVENTO,2020,urgencias,13845
+SAN ANDRES SOTAVENTO,2020,consultas,148218
+SAN ANDRES SOTAVENTO,2020,procedimientos de salud,245858
+SAN ANDRES SOTAVENTO,2021,consultas,195533
+SAN ANDRES SOTAVENTO,2021,procedimientos de salud,330382
+SAN ANDRES SOTAVENTO,2021,urgencias,11612
+SAN ANDRES SOTAVENTO,2021,hospitalizaciones,1785
+SAN ANDRES SOTAVENTO,2017,hospitalizaciones,266
+SAN ANDRES SOTAVENTO,2017,procedimientos de salud,57969
+SAN ANDRES SOTAVENTO,2017,urgencias,672
+SAN ANDRES SOTAVENTO,2017,consultas,24893
+SAN ANDRES SOTAVENTO,2018,consultas,85292
+SAN ANDRES SOTAVENTO,2018,urgencias,4575
+SAN ANDRES SOTAVENTO,2018,hospitalizaciones,991
+SAN ANDRES SOTAVENTO,2018,procedimientos de salud,97860
+PUEBLO NUEVO,2019,procedimientos de salud,83775
+PUEBLO NUEVO,2019,consultas,38752
+PUEBLO NUEVO,2019,hospitalizaciones,999
+PUEBLO NUEVO,2019,urgencias,2734
+PUEBLO NUEVO,2020,hospitalizaciones,5687
+PUEBLO NUEVO,2020,urgencias,7598
+PUEBLO NUEVO,2020,consultas,98531
+PUEBLO NUEVO,2020,procedimientos de salud,233814
+PUEBLO NUEVO,2021,consultas,146276
+PUEBLO NUEVO,2021,procedimientos de salud,274218
+PUEBLO NUEVO,2021,urgencias,6989
+PUEBLO NUEVO,2021,hospitalizaciones,1656
+PUEBLO NUEVO,2017,hospitalizaciones,808
+PUEBLO NUEVO,2017,procedimientos de salud,193520
+PUEBLO NUEVO,2017,urgencias,3812
+PUEBLO NUEVO,2017,consultas,121323
+PUEBLO NUEVO,2018,consultas,81413
+PUEBLO NUEVO,2018,urgencias,3260
+PUEBLO NUEVO,2018,hospitalizaciones,1098
+PUEBLO NUEVO,2018,procedimientos de salud,262378
+COTORRA,2019,procedimientos de salud,40100
+COTORRA,2019,consultas,52914
+COTORRA,2019,hospitalizaciones,604
+COTORRA,2019,urgencias,4581
+COTORRA,2020,hospitalizaciones,906
+COTORRA,2020,urgencias,4266
+COTORRA,2020,consultas,48169
+COTORRA,2020,procedimientos de salud,68612
+COTORRA,2021,consultas,51587
+COTORRA,2021,procedimientos de salud,42189
+COTORRA,2021,urgencias,4589
+COTORRA,2021,hospitalizaciones,774
+COTORRA,2017,hospitalizaciones,333
+COTORRA,2017,procedimientos de salud,83691
+COTORRA,2017,urgencias,2896
+COTORRA,2017,consultas,39784
+COTORRA,2018,consultas,72077
+COTORRA,2018,urgencias,7367
+COTORRA,2018,hospitalizaciones,1035
+COTORRA,2018,procedimientos de salud,210071
+CANALETE,2019,procedimientos de salud,52426
+CANALETE,2019,consultas,38783
+CANALETE,2019,hospitalizaciones,843
+CANALETE,2019,urgencias,3579
+CANALETE,2020,hospitalizaciones,1839
+CANALETE,2020,urgencias,4733
+CANALETE,2020,consultas,38639
+CANALETE,2020,procedimientos de salud,52975
+CANALETE,2021,consultas,44486
+CANALETE,2021,procedimientos de salud,119041
+CANALETE,2021,urgencias,5224
+CANALETE,2021,hospitalizaciones,1110
+CANALETE,2017,hospitalizaciones,174
+CANALETE,2017,procedimientos de salud,39999
+CANALETE,2017,urgencias,1746
+CANALETE,2017,consultas,20986
+CANALETE,2018,consultas,46358
+CANALETE,2018,urgencias,2422
+CANALETE,2018,hospitalizaciones,447
+CANALETE,2018,procedimientos de salud,76002
+CIENAGA DE ORO,2019,procedimientos de salud,383232
+CIENAGA DE ORO,2019,consultas,299351
+CIENAGA DE ORO,2019,hospitalizaciones,4078
+CIENAGA DE ORO,2019,urgencias,14475
+CIENAGA DE ORO,2020,hospitalizaciones,12168
+CIENAGA DE ORO,2020,urgencias,8990
+CIENAGA DE ORO,2020,consultas,96510
+CIENAGA DE ORO,2020,procedimientos de salud,311376
+CIENAGA DE ORO,2021,consultas,96395
+CIENAGA DE ORO,2021,procedimientos de salud,316608
+CIENAGA DE ORO,2021,urgencias,6952
+CIENAGA DE ORO,2021,hospitalizaciones,2937
+CIENAGA DE ORO,2017,hospitalizaciones,1079
+CIENAGA DE ORO,2017,procedimientos de salud,257536
+CIENAGA DE ORO,2017,urgencias,9420
+CIENAGA DE ORO,2017,consultas,157997
+CIENAGA DE ORO,2018,consultas,282066
+CIENAGA DE ORO,2018,urgencias,10947
+CIENAGA DE ORO,2018,hospitalizaciones,1723
+CIENAGA DE ORO,2018,procedimientos de salud,460362
+MOÑITOS,2019,procedimientos de salud,74038
+MOÑITOS,2019,consultas,56471
+MOÑITOS,2019,hospitalizaciones,675
+MOÑITOS,2019,urgencias,1580
+MOÑITOS,2020,hospitalizaciones,1390
+MOÑITOS,2020,urgencias,2098
+MOÑITOS,2020,consultas,71390
+MOÑITOS,2020,procedimientos de salud,69080
+MOÑITOS,2021,consultas,64010
+MOÑITOS,2021,procedimientos de salud,111764
+MOÑITOS,2021,urgencias,1851
+MOÑITOS,2021,hospitalizaciones,742
+MOÑITOS,2017,hospitalizaciones,98
+MOÑITOS,2017,procedimientos de salud,33084
+MOÑITOS,2017,urgencias,798
+MOÑITOS,2017,consultas,13867
+MOÑITOS,2018,consultas,36049
+MOÑITOS,2018,urgencias,487
+MOÑITOS,2018,hospitalizaciones,319
+MOÑITOS,2018,procedimientos de salud,66565
+TUCHIN,2019,procedimientos de salud,153187
+TUCHIN,2019,consultas,65489
+TUCHIN,2019,hospitalizaciones,738
+TUCHIN,2019,urgencias,2410
+TUCHIN,2020,hospitalizaciones,1592
+TUCHIN,2020,urgencias,1359
+TUCHIN,2020,consultas,59170
+TUCHIN,2020,procedimientos de salud,182503
+TUCHIN,2021,consultas,148745
+TUCHIN,2021,procedimientos de salud,257011
+TUCHIN,2021,urgencias,1871
+TUCHIN,2021,hospitalizaciones,1671
+TUCHIN,2017,hospitalizaciones,237
+TUCHIN,2017,procedimientos de salud,68817
+TUCHIN,2017,urgencias,419
+TUCHIN,2017,consultas,32082
+TUCHIN,2018,consultas,58513
+TUCHIN,2018,urgencias,619
+TUCHIN,2018,hospitalizaciones,739
+TUCHIN,2018,procedimientos de salud,95804
+SAN JOSE DE URE,2019,procedimientos de salud,17102
+SAN JOSE DE URE,2019,consultas,11915
+SAN JOSE DE URE,2019,hospitalizaciones,178
+SAN JOSE DE URE,2019,urgencias,359
+SAN JOSE DE URE,2020,hospitalizaciones,588
+SAN JOSE DE URE,2020,urgencias,804
+SAN JOSE DE URE,2020,consultas,16811
+SAN JOSE DE URE,2020,procedimientos de salud,48980
+SAN JOSE DE URE,2021,consultas,11904
+SAN JOSE DE URE,2021,procedimientos de salud,45775
+SAN JOSE DE URE,2021,urgencias,569
+SAN JOSE DE URE,2021,hospitalizaciones,298
+SAN JOSE DE URE,2017,hospitalizaciones,406
+SAN JOSE DE URE,2017,procedimientos de salud,29765
+SAN JOSE DE URE,2017,urgencias,1066
+SAN JOSE DE URE,2017,consultas,14238
+SAN JOSE DE URE,2018,consultas,44274
+SAN JOSE DE URE,2018,urgencias,961
+SAN JOSE DE URE,2018,hospitalizaciones,410
+SAN JOSE DE URE,2018,procedimientos de salud,84481
+PLANETA RICA,2019,procedimientos de salud,108018
+PLANETA RICA,2019,consultas,151280
+PLANETA RICA,2019,hospitalizaciones,1347
+PLANETA RICA,2019,urgencias,5243
+PLANETA RICA,2020,hospitalizaciones,1082
+PLANETA RICA,2020,urgencias,20350
+PLANETA RICA,2020,consultas,36795
+PLANETA RICA,2020,procedimientos de salud,239340
+PLANETA RICA,2021,consultas,162725
+PLANETA RICA,2021,procedimientos de salud,339508
+PLANETA RICA,2021,urgencias,13729
+PLANETA RICA,2021,hospitalizaciones,3161
+PLANETA RICA,2017,hospitalizaciones,1189
+PLANETA RICA,2017,procedimientos de salud,342212
+PLANETA RICA,2017,urgencias,5615
+PLANETA RICA,2017,consultas,112340
+PLANETA RICA,2018,consultas,224352
+PLANETA RICA,2018,urgencias,6022
+PLANETA RICA,2018,hospitalizaciones,2678
+PLANETA RICA,2018,procedimientos de salud,350507
+CERETE,2019,procedimientos de salud,809760
+CERETE,2019,consultas,549906
+CERETE,2019,hospitalizaciones,9309
+CERETE,2019,urgencias,20533
+CERETE,2020,hospitalizaciones,11646
+CERETE,2020,urgencias,21622
+CERETE,2020,consultas,153862
+CERETE,2020,procedimientos de salud,503419
+CERETE,2021,consultas,402701
+CERETE,2021,procedimientos de salud,1247420
+CERETE,2021,urgencias,31248
+CERETE,2021,hospitalizaciones,8476
+CERETE,2017,hospitalizaciones,3134
+CERETE,2017,procedimientos de salud,586891
+CERETE,2017,urgencias,30901
+CERETE,2017,consultas,314775
+CERETE,2018,consultas,591615
+CERETE,2018,urgencias,36052
+CERETE,2018,hospitalizaciones,4625
+CERETE,2018,procedimientos de salud,292863
+SAN BERNARDO DEL VIENTO,2019,procedimientos de salud,107410
+SAN BERNARDO DEL VIENTO,2019,consultas,104440
+SAN BERNARDO DEL VIENTO,2019,hospitalizaciones,913
+SAN BERNARDO DEL VIENTO,2019,urgencias,1068
+SAN BERNARDO DEL VIENTO,2020,hospitalizaciones,2180
+SAN BERNARDO DEL VIENTO,2020,urgencias,5908
+SAN BERNARDO DEL VIENTO,2020,consultas,52660
+SAN BERNARDO DEL VIENTO,2020,procedimientos de salud,119433
+SAN BERNARDO DEL VIENTO,2021,consultas,105979
+SAN BERNARDO DEL VIENTO,2021,procedimientos de salud,234029
+SAN BERNARDO DEL VIENTO,2021,urgencias,7592
+SAN BERNARDO DEL VIENTO,2021,hospitalizaciones,1239
+SAN BERNARDO DEL VIENTO,2017,hospitalizaciones,559
+SAN BERNARDO DEL VIENTO,2017,procedimientos de salud,123446
+SAN BERNARDO DEL VIENTO,2017,urgencias,1639
+SAN BERNARDO DEL VIENTO,2017,consultas,92388
+SAN BERNARDO DEL VIENTO,2018,consultas,174611
+SAN BERNARDO DEL VIENTO,2018,urgencias,1073
+SAN BERNARDO DEL VIENTO,2018,hospitalizaciones,1769
+SAN BERNARDO DEL VIENTO,2018,procedimientos de salud,433769
+PUERTO ESCONDIDO,2019,procedimientos de salud,50199
+PUERTO ESCONDIDO,2019,consultas,24800
+PUERTO ESCONDIDO,2019,hospitalizaciones,1598
+PUERTO ESCONDIDO,2019,urgencias,1079
+PUERTO ESCONDIDO,2020,hospitalizaciones,1276
+PUERTO ESCONDIDO,2020,urgencias,1082
+PUERTO ESCONDIDO,2020,consultas,13414
+PUERTO ESCONDIDO,2020,procedimientos de salud,66350
+PUERTO ESCONDIDO,2021,consultas,21261
+PUERTO ESCONDIDO,2021,procedimientos de salud,51643
+PUERTO ESCONDIDO,2021,urgencias,1192
+PUERTO ESCONDIDO,2021,hospitalizaciones,896
+PUERTO ESCONDIDO,2017,hospitalizaciones,1327
+PUERTO ESCONDIDO,2017,procedimientos de salud,74047
+PUERTO ESCONDIDO,2017,urgencias,2133
+PUERTO ESCONDIDO,2017,consultas,26921
+PUERTO ESCONDIDO,2018,consultas,52731
+PUERTO ESCONDIDO,2018,urgencias,1398
+PUERTO ESCONDIDO,2018,hospitalizaciones,1768
+PUERTO ESCONDIDO,2018,procedimientos de salud,84468
+LORICA,2019,procedimientos de salud,287718
+LORICA,2019,consultas,233716
+LORICA,2019,hospitalizaciones,6204
+LORICA,2019,urgencias,5317
+LORICA,2020,hospitalizaciones,3746
+LORICA,2020,urgencias,15510
+LORICA,2020,consultas,142013
+LORICA,2020,procedimientos de salud,310985
+LORICA,2021,consultas,247988
+LORICA,2021,procedimientos de salud,429395
+LORICA,2021,urgencias,11366
+LORICA,2021,hospitalizaciones,3006
+LORICA,2017,hospitalizaciones,2416
+LORICA,2017,procedimientos de salud,675605
+LORICA,2017,urgencias,11901
+LORICA,2017,consultas,168213
+LORICA,2018,consultas,523648
+LORICA,2018,urgencias,5588
+LORICA,2018,hospitalizaciones,4501
+LORICA,2018,procedimientos de salud,366846
+AYAPEL,2019,procedimientos de salud,218946
+AYAPEL,2019,consultas,92031
+AYAPEL,2019,hospitalizaciones,2414
+AYAPEL,2019,urgencias,3346
+AYAPEL,2020,hospitalizaciones,4041
+AYAPEL,2020,urgencias,10543
+AYAPEL,2020,consultas,106273
+AYAPEL,2020,procedimientos de salud,293302
+AYAPEL,2021,consultas,83496
+AYAPEL,2021,procedimientos de salud,251384
+AYAPEL,2021,urgencias,3939
+AYAPEL,2021,hospitalizaciones,1939
+AYAPEL,2017,hospitalizaciones,811
+AYAPEL,2017,procedimientos de salud,11606
+AYAPEL,2017,urgencias,2309
+AYAPEL,2017,consultas,34040
+AYAPEL,2018,consultas,55696
+AYAPEL,2018,urgencias,4836
+AYAPEL,2018,hospitalizaciones,1770
+AYAPEL,2018,procedimientos de salud,324483
+MONTELIBANO,2019,procedimientos de salud,394973
+MONTELIBANO,2019,consultas,265234
+MONTELIBANO,2019,hospitalizaciones,4384
+MONTELIBANO,2019,urgencias,17453
+MONTELIBANO,2020,hospitalizaciones,3774
+MONTELIBANO,2020,urgencias,18045
+MONTELIBANO,2020,consultas,129810
+MONTELIBANO,2020,procedimientos de salud,286819
+MONTELIBANO,2021,consultas,136013
+MONTELIBANO,2021,procedimientos de salud,293389
+MONTELIBANO,2021,urgencias,13517
+MONTELIBANO,2021,hospitalizaciones,2379
+MONTELIBANO,2017,hospitalizaciones,3552
+MONTELIBANO,2017,procedimientos de salud,394577
+MONTELIBANO,2017,urgencias,32344
+MONTELIBANO,2017,consultas,203936
+MONTELIBANO,2018,consultas,299359
+MONTELIBANO,2018,urgencias,10760
+MONTELIBANO,2018,hospitalizaciones,3013
+MONTELIBANO,2018,procedimientos de salud,488121
+BUENAVISTA,2019,procedimientos de salud,142632
+BUENAVISTA,2019,consultas,26592
+BUENAVISTA,2019,hospitalizaciones,850
+BUENAVISTA,2019,urgencias,1152
+BUENAVISTA,2020,hospitalizaciones,1211
+BUENAVISTA,2020,urgencias,3589
+BUENAVISTA,2020,consultas,47189
+BUENAVISTA,2020,procedimientos de salud,112662
+BUENAVISTA,2021,consultas,45663
+BUENAVISTA,2021,procedimientos de salud,75370
+BUENAVISTA,2021,urgencias,1475
+BUENAVISTA,2021,hospitalizaciones,718
+BUENAVISTA,2017,hospitalizaciones,1062
+BUENAVISTA,2017,procedimientos de salud,72709
+BUENAVISTA,2017,urgencias,6147
+BUENAVISTA,2017,consultas,67342
+BUENAVISTA,2018,consultas,105729
+BUENAVISTA,2018,urgencias,1581
+BUENAVISTA,2018,hospitalizaciones,773
+BUENAVISTA,2018,procedimientos de salud,174152
+PUERTO LIBERTADOR,2019,procedimientos de salud,179808
+PUERTO LIBERTADOR,2019,consultas,57339
+PUERTO LIBERTADOR,2019,hospitalizaciones,1392
+PUERTO LIBERTADOR,2019,urgencias,3820
+PUERTO LIBERTADOR,2020,hospitalizaciones,5018
+PUERTO LIBERTADOR,2020,urgencias,7602
+PUERTO LIBERTADOR,2020,consultas,57837
+PUERTO LIBERTADOR,2020,procedimientos de salud,128741
+PUERTO LIBERTADOR,2021,consultas,76270
+PUERTO LIBERTADOR,2021,procedimientos de salud,151978
+PUERTO LIBERTADOR,2021,urgencias,4397
+PUERTO LIBERTADOR,2021,hospitalizaciones,1415
+PUERTO LIBERTADOR,2017,hospitalizaciones,1565
+PUERTO LIBERTADOR,2017,procedimientos de salud,192382
+PUERTO LIBERTADOR,2017,urgencias,5957
+PUERTO LIBERTADOR,2017,consultas,94425
+PUERTO LIBERTADOR,2018,consultas,138769
+PUERTO LIBERTADOR,2018,urgencias,4771
+PUERTO LIBERTADOR,2018,hospitalizaciones,1406
+PUERTO LIBERTADOR,2018,procedimientos de salud,206190
+VALENCIA,2019,procedimientos de salud,134923
+VALENCIA,2019,consultas,114572
+VALENCIA,2019,hospitalizaciones,2431
+VALENCIA,2019,urgencias,1420
+VALENCIA,2020,hospitalizaciones,2995
+VALENCIA,2020,urgencias,6290
+VALENCIA,2020,consultas,82353
+VALENCIA,2020,procedimientos de salud,114373
+VALENCIA,2021,consultas,61469
+VALENCIA,2021,procedimientos de salud,153198
+VALENCIA,2021,urgencias,3317
+VALENCIA,2021,hospitalizaciones,2067
+VALENCIA,2017,hospitalizaciones,709
+VALENCIA,2017,procedimientos de salud,112158
+VALENCIA,2017,urgencias,912
+VALENCIA,2017,consultas,69105
+VALENCIA,2018,consultas,111150
+VALENCIA,2018,urgencias,599
+VALENCIA,2018,hospitalizaciones,1282
+VALENCIA,2018,procedimientos de salud,135905
+SAN CARLOS,2019,procedimientos de salud,89920
+SAN CARLOS,2019,consultas,57960
+SAN CARLOS,2019,hospitalizaciones,1216
+SAN CARLOS,2019,urgencias,2523
+SAN CARLOS,2020,hospitalizaciones,939
+SAN CARLOS,2020,urgencias,1218
+SAN CARLOS,2020,consultas,45200
+SAN CARLOS,2020,procedimientos de salud,34637
+SAN CARLOS,2021,consultas,37564
+SAN CARLOS,2021,procedimientos de salud,173104
+SAN CARLOS,2021,urgencias,492
+SAN CARLOS,2021,hospitalizaciones,771
+SAN CARLOS,2017,hospitalizaciones,330
+SAN CARLOS,2017,procedimientos de salud,40621
+SAN CARLOS,2017,urgencias,1119
+SAN CARLOS,2017,consultas,29615
+SAN CARLOS,2018,consultas,72567
+SAN CARLOS,2018,urgencias,901
+SAN CARLOS,2018,hospitalizaciones,665
+SAN CARLOS,2018,procedimientos de salud,165291
+LA APARTADA,2019,procedimientos de salud,20660
+LA APARTADA,2019,consultas,15108
+LA APARTADA,2019,hospitalizaciones,410
+LA APARTADA,2019,urgencias,987
+LA APARTADA,2020,hospitalizaciones,441
+LA APARTADA,2020,urgencias,1029
+LA APARTADA,2020,consultas,14233
+LA APARTADA,2020,procedimientos de salud,16361
+LA APARTADA,2021,consultas,16774
+LA APARTADA,2021,procedimientos de salud,29571
+LA APARTADA,2021,urgencias,1712
+LA APARTADA,2021,hospitalizaciones,369
+LA APARTADA,2017,hospitalizaciones,215
+LA APARTADA,2017,procedimientos de salud,44962
+LA APARTADA,2017,urgencias,1751
+LA APARTADA,2017,consultas,30482
+LA APARTADA,2018,consultas,14148
+LA APARTADA,2018,urgencias,1010
+LA APARTADA,2018,hospitalizaciones,451
+LA APARTADA,2018,procedimientos de salud,52994
+CHIMA,2019,procedimientos de salud,82303
+CHIMA,2019,consultas,43144
+CHIMA,2019,hospitalizaciones,1094
+CHIMA,2019,urgencias,2724
+CHIMA,2020,hospitalizaciones,931
+CHIMA,2020,urgencias,1962
+CHIMA,2020,consultas,26936
+CHIMA,2020,procedimientos de salud,89759
+CHIMA,2021,consultas,28324
+CHIMA,2021,procedimientos de salud,37468
+CHIMA,2021,urgencias,814
+CHIMA,2021,hospitalizaciones,357
+CHIMA,2017,hospitalizaciones,223
+CHIMA,2017,procedimientos de salud,14422
+CHIMA,2017,urgencias,487
+CHIMA,2017,consultas,6428
+CHIMA,2018,consultas,7614
+CHIMA,2018,urgencias,464
+CHIMA,2018,hospitalizaciones,341
+CHIMA,2018,procedimientos de salud,14551
+MONTERIA,2019,procedimientos de salud,1330053
+MONTERIA,2019,consultas,1376973
+MONTERIA,2019,hospitalizaciones,77341
+MONTERIA,2019,urgencias,63147
+MONTERIA,2020,hospitalizaciones,32659
+MONTERIA,2020,urgencias,11952
+MONTERIA,2020,consultas,831722
+MONTERIA,2020,procedimientos de salud,510555
+MONTERIA,2021,consultas,408963
+MONTERIA,2021,procedimientos de salud,1567583
+MONTERIA,2021,urgencias,57148
+MONTERIA,2021,hospitalizaciones,16498
+MONTERIA,2017,hospitalizaciones,9726
+MONTERIA,2017,procedimientos de salud,2077096
+MONTERIA,2017,urgencias,58436
+MONTERIA,2017,consultas,417222
+MONTERIA,2018,consultas,916728
+MONTERIA,2018,urgencias,53358
+MONTERIA,2018,hospitalizaciones,40724
+MONTERIA,2018,procedimientos de salud,3821230
+LOS CORDOBAS,2019,procedimientos de salud,73378
+LOS CORDOBAS,2019,consultas,45531
+LOS CORDOBAS,2019,hospitalizaciones,972
+LOS CORDOBAS,2019,urgencias,3059
+LOS CORDOBAS,2020,hospitalizaciones,939
+LOS CORDOBAS,2020,urgencias,1895
+LOS CORDOBAS,2020,consultas,24302
+LOS CORDOBAS,2020,procedimientos de salud,55331
+LOS CORDOBAS,2021,consultas,28148
+LOS CORDOBAS,2021,procedimientos de salud,82288
+LOS CORDOBAS,2021,urgencias,1292
+LOS CORDOBAS,2021,hospitalizaciones,455
+LOS CORDOBAS,2017,hospitalizaciones,313
+LOS CORDOBAS,2017,procedimientos de salud,90521
+LOS CORDOBAS,2017,urgencias,1316
+LOS CORDOBAS,2017,consultas,27317
+LOS CORDOBAS,2018,consultas,31431
+LOS CORDOBAS,2018,urgencias,1670
+LOS CORDOBAS,2018,hospitalizaciones,261
+LOS CORDOBAS,2018,procedimientos de salud,121271
