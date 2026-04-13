@@ -108,3 +108,8 @@ Servicios con predicciones para cada municipio:
 Especialización en Analítica de Datos
 Corporación Unificada Nacional de Educación Superior (CUN)
 Bogotá, 2026
+
+## Repositorio
+
+Este proyecto está disponible en GitHub:  
+[https://github.com/laurhenals/proyecto-salud-cordoba](https://github.com/laurhenals/proyecto-salud-cordoba)
